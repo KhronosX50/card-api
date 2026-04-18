@@ -1,0 +1,14 @@
+{
+  "name": "agon-maches-card-api",
+  "version": "1.0.0",
+  "description": "Card image generator for Agōn Máchēs",
+  "main": "api/card.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy"
+  },
+  "dependencies": {
+    "puppeteer-core": "^21.0.0",
+    "@sparticuz/chromium": "^121.0.0"
+  }
+}
